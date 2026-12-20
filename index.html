@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohammed Ibrahim S — AI & Data Science student exploring AWS Cloud, DevOps and software development.">
+  <title>Mohammed Ibrahim S | Cloud & DevOps Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">IB<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a><a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</p>
+        <h1>Hi, I'm <span>Mohammed Ibrahim S.</span></h1>
+        <h2>AI & Data Science Student <span class="muted">|</span> Cloud & DevOps Enthusiast</h2>
+        <p class="hero-text">I enjoy learning new technologies and building practical projects. I'm currently exploring AWS Cloud, DevOps, automation and software development.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-facts"><span>📍 India</span><span>☁️ AWS & Cloud</span><span>⚙️ DevOps</span></div>
+      </div>
+      <div class="hero-art" aria-label="Cloud technology illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="core-card"><div class="cloud-icon">☁</div><strong>BUILD</strong><span>LEARN · CREATE · DEPLOY</span></div>
+        <span class="float-tag tag-one">AWS</span><span class="float-tag tag-two">Linux</span>
+        <span class="float-tag tag-three">Git</span><span class="float-tag tag-four">Terraform</span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious mind. <span>Practical builder.</span></h2></div>
+      <div class="about-grid">
+        <article class="about-card">
+          <p>I'm pursuing a B.Tech in Artificial Intelligence and Data Science at <strong>St. Joseph's Institute of Technology</strong>. Alongside my academic learning, I'm building my foundation in cloud computing and DevOps.</p>
+          <p>I like learning by doing — setting up cloud resources, writing code, solving errors and improving projects step by step. My goal is to grow into a cloud-focused engineering role and contribute to real-world projects.</p>
+        </article>
+        <aside class="education-card"><span class="card-icon">🎓</span><p class="eyebrow">EDUCATION</p><h3>B.Tech — Artificial Intelligence and Data Science</h3><p>St. Joseph's Institute of Technology</p><span class="pill">2024 – 2028</span></aside>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT I'M WORKING WITH</p><h2>My <span>technical toolkit</span></h2></div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-symbol">☁</div><h3>Cloud & Infrastructure</h3><p>AWS · EC2 · S3 · IAM · VPC · RDS · CloudWatch</p></article>
+          <article class="skill-card"><div class="skill-symbol">⌘</div><h3>DevOps & Tools</h3><p>Linux · Git · GitHub · GitHub Actions · Docker · Terraform</p></article>
+          <article class="skill-card"><div class="skill-symbol">〈/〉</div><h3>Programming</h3><p>Python · Java · C · HTML · CSS · JavaScript</p></article>
+          <article class="skill-card"><div class="skill-symbol">✧</div><h3>Areas of Interest</h3><p>Cloud Computing · DevOps · AI · Machine Learning · Data Science</p></article>
+        </div>
+        <p class="small-note">This section reflects tools and technologies I have been learning and practising.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">THINGS I'VE BUILT</p><h2>Selected <span>projects</span></h2></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-top"><span class="project-number">01</span><span class="project-type">CLOUD</span></div><h3>Static Website Hosting on AWS S3</h3><p>Hosted a static portfolio website using Amazon S3 and explored bucket configuration, static website hosting and public-read access for website files.</p><div class="tags"><span>AWS S3</span><span>HTML</span><span>CSS</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">02</span><span class="project-type">INFRASTRUCTURE</span></div><h3>AWS Infrastructure with Terraform</h3><p>Practised infrastructure as code by defining AWS networking resources, including a VPC, subnets, route tables and an Internet Gateway using Terraform.</p><div class="tags"><span>AWS</span><span>Terraform</span><span>IaC</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">03</span><span class="project-type">CLOUD APPLICATION</span></div><h3>EC2 and RDS Web Application</h3><p>Worked on a cloud-hosted application using Amazon EC2 and RDS, with security groups and database connectivity. Explored load balancing and monitoring concepts.</p><div class="tags"><span>EC2</span><span>RDS</span><span>CloudWatch</span></div></article>
+        <article class="project-card"><div class="project-top"><span class="project-number">04</span><span class="project-type">GENERATIVE AI</span></div><h3>Flappy Bird with AWS Kiro</h3><p>Explored AI-assisted development by using AWS Kiro to build a simple Flappy Bird-style game and learn through hands-on experimentation.</p><div class="tags"><span>AWS Kiro</span><span>AI-assisted development</span></div></article>
+      </div>
+      <p class="small-note">Add the GitHub repository links to each project card when your project repositories are ready.</p>
+    </section>
+
+    <section class="section section-soft" id="certifications">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">LEARNING MILESTONES</p><h2>Certifications & <span>learning</span></h2></div>
+        <div class="cert-list">
+          <div class="cert-item"><span class="cert-icon">☁</span><div><h3>AWS Academy Graduate — Generative AI Foundations</h3><p>AWS Academy</p></div><span class="cert-mark">Completed</span></div>
+          <div class="cert-item"><span class="cert-icon">📘</span><div><h3>Python for Data Science</h3><p>NPTEL — Elite, 65%</p></div><span class="cert-mark">Completed</span></div>
+          <div class="cert-item"><span class="cert-icon">💡</span><div><h3>Design Thinking – A Primer</h3><p>NPTEL · IIT Madras</p></div><span class="cert-mark">Completed</span></div>
+          <div class="cert-item"><span class="cert-icon">🌐</span><div><h3>Web Development Internship</h3><p>KODBUD Solutions · 1 month</p></div><span class="cert-mark">Completed</span></div>
+          <div class="cert-item"><span class="cert-icon">🛠</span><div><h3>Infosys Springboard</h3><p>Online learning programme</p></div><span class="cert-mark">Completed</span></div>
+        </div>
+        <p class="small-note">Only list credentials you have actually completed. Add certificate verification links where available.</p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity or an idea?</h2>
+        <p>I'm always interested in learning, collaborating and connecting with people in technology.</p>
+        <div class="contact-actions">
+          <!-- Replace the email and LinkedIn placeholders before publishing. -->
+          <a class="button light" href="mailto:YOUR_EMAIL@example.com">Email me ↗</a>
+          <a class="button outline-light" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="button outline-light" href="https://github.com/imd406095-wq" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <p class="contact-warning">Before publishing: replace YOUR_EMAIL@example.com and the LinkedIn homepage link with your real profile links.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">IB<span>.</span></a><p>Designed and built with HTML, CSS & JavaScript.</p><p>© <span id="year"></span> Mohammed Ibrahim S</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
