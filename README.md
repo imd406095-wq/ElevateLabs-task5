@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Personal Portfolio — GitHub Pages
 
 A responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
@@ -25,6 +24,13 @@ A responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
 
 ## Update the website
 Edit the files, commit the changes and push them to the `main` branch. GitHub Pages will redeploy automatically.
-=======
-# ElevateLabs-task5
->>>>>>> cec6279ac8ead1d3a51e739b5a69740c6cf17e9a
+
+## Screenshots
+<img width="1535" height="862" alt="Screenshot 2026-12-20 144125" src="https://github.com/user-attachments/assets/597d6d4f-c32e-42bf-81fa-2d7f5eca2311" />
+
+<img width="1535" height="822" alt="Screenshot 2026-12-20 144020" src="https://github.com/user-attachments/assets/f983cabc-bb41-4ad2-94ac-0ff68ed33fae" />
+
+<img width="1535" height="818" alt="Screenshot 2026-12-20 144002" src="https://github.com/user-attachments/assets/27ff255e-b871-4041-a602-226c8ae9eed2" />
+
+<img width="1535" height="822" alt="Screenshot 2026-12-20 143813" src="https://github.com/user-attachments/assets/5a53476b-cb9f-445a-9977-75b63e36d93b" />
+
